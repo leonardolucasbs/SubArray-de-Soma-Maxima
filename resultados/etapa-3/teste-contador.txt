@@ -1,0 +1,7 @@
+OK: 4473 comparações versão/entrada de saída, contagem exata e limite.
+OK: executadas + folga dos ifs = f(n) nas mesmas 4473 comparações.
+Traçados manuais: três unitários, dois pares e um prefixo com sentinela.
+Incluídos 625 vetores exaustivos de tamanho 4 e oito vetores dirigidos adicionais.
+f(1000) de v0 a v6: [841341505, 839342505, 3508505, 3505505, 10999, 9000, 7999]
+OK: melhor caso da v0, contagem em long, seis reduções para n de 1 a 1000.
+OK: 15 igualdades com o limite, sem folga, nas testemunhas de v4, v5 e v6.
