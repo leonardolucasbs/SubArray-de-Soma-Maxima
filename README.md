@@ -29,7 +29,7 @@ O trabalho acompanha sete implementações Java do mesmo problema. A soma acumul
 - `src/Versoes.java` contém o código canônico. `VersoesContadas.java` espelha os sete métodos. `Contador.java`, `Custos.java` e `ContagemExata.java` implementam a instrumentação, os limites e o oráculo independente.
 - `src/Versao.java` associa métodos, limites e classes. `Entradas.java` gera os vetores. As entradas executáveis são `TesteEquivalencia`, `TesteContador` e `Experimento`.
 - `resultados/` contém os logs dos dois testes, o ambiente, quatro CSVs, a validação e três gráficos. `medicoes.csv` guarda cada lote, `tempos.csv` as medianas, `ganho.csv` as duas razões e `contador.csv` as contagens por perfil.
-- `relatorio/` contém as cinco etapas, o consolidado em Markdown e PDF, o relatório técnico e o roteiro de apresentação. [Alterações](relatorio/refatoracoes.md) · [Roteiro de até dez minutos](relatorio/roteiro-apresentacao.md)
+- `relatorio/` contém as cinco etapas, o consolidado em Markdown e PDF, o relatório técnico. [Alterações](relatorio/refatoracoes.md)
 
 ## Como executar o projeto
 
@@ -154,7 +154,7 @@ Logo n³/2 ≤ f0(n) ≤ 2n³ para todo n ≥ 8. O melhor caso também contém (
 | 20 | 4.000 | 10.035 | 16.000 | sim |
 | 50 | 62.500 | 124.580 | 250.000 | sim |
 
-![Gráfico da complexidade da v0](resultados/theta_v0.png)
+**[INSERIR IMAGEM AQUI — Gráfico da demonstração de Θ(n³) da v0]**
 
 <!-- Para inserir o gráfico, remova este comentário e substitua o marcador por: ![Limites cúbicos, função da v0 e início da faixa demonstrada em n = 8.](resultados/theta_v0.png) -->
 
@@ -713,13 +713,13 @@ Para facilitar a leitura, as colunas de v0 a v3 estão em **milissegundos** e as
 | 8.000 | — | — | 10,8703 | 11,3017 | 8,953 | 9,775 | 4,184 |
 | 16.000 | — | — | 43,5444 | 45,1524 | 17,919 | 19,638 | 8,606 |
 
-![Gráfico de tempo de execução](resultados/tempo_x_n.png)
+**[INSERIR IMAGEM AQUI — Gráfico de tempo × tamanho da entrada (n)]**
 
 <!-- Para inserir o gráfico, remova este comentário e substitua o marcador por: ![Medianas por chamada das sete versões, nos tamanhos efetivamente medidos.](resultados/tempo_x_n.png) -->
 
 A escala logarítmica permite mostrar no mesmo plano chamadas de dezenas de nanossegundos e de centenas de milissegundos. Para a mesma entrada de n = 2.000, as 15 medições de v0 variaram de 392,61 a 412,50 ms. Na v6, as médias por chamada dos lotes variaram de 1,060 a 1,072 µs. [Medianas e razões](resultados/tempos.csv)
 
-![Gráfico de tempo dividido por f(n)](resultados/razao_x_n.png)
+**[INSERIR IMAGEM AQUI — Gráfico de tempo ÷ f(n) × n]**
 
 <!-- Para inserir o gráfico, remova este comentário e substitua o marcador por: ![Tempo mediano em nanossegundos dividido pelo limite didático de primitivas de cada versão.](resultados/razao_x_n.png) -->
 
