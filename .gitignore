@@ -1,0 +1,8 @@
+# Classes compiladas (javac -d out)
+out/
+
+# Python
+__pycache__/
+
+# HTML temporário do gerador do PDF
+relatorio/_relatorio.html

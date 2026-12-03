@@ -1,0 +1,17 @@
+Início da execução = 2026-12-02T21:42:19.227528500-03:00[America/Fortaleza]
+Sistema = Windows 11 10.0 (amd64)
+Equipamento informado pelo sistema = não coletado
+Modelo do processador = não coletado
+Núcleos físicos = não coletado
+Processadores lógicos disponíveis à JVM = 12
+RAM física total visível ao sistema (bytes) = 33515024384
+Java = 25.0.1+8-LTS-27 / Oracle Corporation
+JVM = Java HotSpot(TM) 64-Bit Server VM / 25.0.1+8-LTS-27
+Opções da JVM = []
+Semente base = 2026. Entrada de tempo: Random(base + n).
+Repetições por versão e tamanho = 15
+Ordem = rodadas externas; em cada rodada todos os tamanhos (ordem rotativa) e, em cada tamanho, todas as versões (ordem rotativa).
+Aquecimento global por versão em n=128 (cúbica/quadrática/linear) = 100/1200/16000
+Aquecimento local por versão e tamanho (lotes) = 3
+Chamadas por lote linear = max(16, 262144 / n), divisão inteira. Demais = 1.
+Topologia informada pelo ambiente de execução. Virtualização não aferida.

@@ -1,0 +1,2 @@
+OK: v1 a v6 deram a mesma saída da v0 em 4925 casos (20 dirigidos + 1000 aleatórios + 3905 exaustivos)
+Diagnóstico separado, overflow em [MIN_VALUE, -1]. v0=2147483647, v4=-1, v5=-1, v6=-1
