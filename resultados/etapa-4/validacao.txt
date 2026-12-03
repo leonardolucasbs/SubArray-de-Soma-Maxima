@@ -1,0 +1,3 @@
+OK: 1065 lotes, 71 medianas, 231 contagens.
+OK: executadas + folga = f(n) nas 231 contagens.
+OK: cobertura, repetições, ordem, tempos por chamada, limites, razões e ganho.
